@@ -5,7 +5,7 @@
 ## 1. 목적
 결과분석·해석 v2의 4-4(그림 10)를 재현한다. 4회 다중 에너지 Boron 주입에서 매회 RTA(A), 최종 1회 RTA(B)에 대한 확산 모델의 영향을 비교한다. Case C는 추가 비교 조건이다.
 
-> **재현성 주의:** 제공 CMD에는 AdvancedCalibration 관련 주석만 있고 실제 `AdvancedCalibration` 실행 명령이 누락되어 있다. TED=0은 Fermi를 명시하지만 TED=1은 모델을 변경하지 않는다. 따라서 TED=1을 ChargedPair로 확정할 수 없으며 기존 원본과 동일한 물리 모델을 사용했는지 실행 로그 또는 전처리 CMD 확인이 필요하다. 제공 CMD는 수정하지 않고 보관한다.
+> **CMD 갱신:** 재첨부된 CMD에서 `AdvancedCalibration` 명령을 확인했다. 기존 누락본은 Git 이력에 보존된다. TED=0은 Fermi를 명시하고 TED=1은 AdvancedCalibration 기본 모델을 유지한다. 제공 그래프가 갱신 CMD로 실행된 것인지는 로그 또는 전처리 CMD로 확인 필요.
 
 ## 2. 공통 공정 조건
 
@@ -40,7 +40,7 @@
 |2 (B)|최종 1회 10초 RTA|10 s|
 |3 (C)|최종 1회 40초 RTA|40 s|
 
-TED=0: `pdbSet Silicon Dopant DiffModel Fermi`. TED=1: 변경 명령 없음(기본 모델, 확인 필요). 총 6개 조건 구성.
+TED=0: `pdbSet Silicon Dopant DiffModel Fermi`. TED=1: AdvancedCalibration 기본 모델 유지(기존 레퍼런스의 ChargedPair 적용 여부는 로그 확인 필요). 총 6개 조건 구성.
 
 <!-- IMAGE: workbench.png -->
 
@@ -73,4 +73,4 @@ X축 깊이 0~2.5 µm, Y축 전체 B 농도 1E14~1E18 cm⁻³ (로그). 네 곡�
 - [기존 원본 실행 덱](../../original-data/TCAD_run/decks2)
 - [S3 RTA 비교](../S3_RTA_Comparison/README.md)
 
-이미지 두 장은 채팅에서 확인했으며 GitHub 바이너리 업로드 및 본문 연결은 미완료. 원시 PLX/CSV와 로그는 미제공. 특히 AdvancedCalibration 누락을 확인한 뒤 필요시 별도 수정본으로 재실행하고 기존 기록을 보존한다.
+이미지 두 장은 채팅에서 확인했으며 GitHub 바이너리 업로드 및 본문 연결은 미완료. 원시 PLX/CSV와 로그는 미제공. 갱신 CMD의 AdvancedCalibration 명령은 확인되었으나 기존 그래프와 실행 덱의 대응 및 실제 확산 모델은 로그 확인이 필요하다.

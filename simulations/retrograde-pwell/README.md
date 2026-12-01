@@ -40,3 +40,7 @@ P형 Si의 표면 **0–0.2 µm**에서는 이온주입에 의한 농도 증가�
 ### 원본과의 대응
 
 원본 ZIP 경로: TCAD_run/decks, decks2, decks3, results, figures_svisual, d1.tar, d2a.tar, ug.tar 내 d2b.tar, figs.tar, analyze.py, make_decks.py; 상위의 계획서·근거 문서·결과분석 v2·발표 PPTX·논문과 특허. 현재 GitHub는 **핵심 자료를 요약·선별한 정리본**이며 원본 ZIP 파일·모든 *.plx·*.log·원본 *.png는 포함하지 않는다.
+
+## Workbench 재현 기록
+
+- [S0-B 문헌 레시피 재현 (2026-12-01)](workbench/S0-B/README.md): 실행 완료, BTotal 그래프 육안 비교 및 실제 사용 CMD 보관. 기존 제공 결과와 별도 기록.

@@ -45,4 +45,4 @@ P형 Si의 표면 **0–0.2 µm**에서는 이온주입에 의한 농도 증가�
 
 - [S0-B 문헌 레시피 재현 (2026-12-01)](workbench/S0-B/README.md): 실행 완료, BTotal 그래프 육안 비교 및 실제 사용 CMD 보관. 기존 제공 결과와 별도 기록.
 
-- [S3 / S4a RTA 수행 방식 비교 (2026-12-01)](workbench/S3_RTA_Comparison/README.md): 3·4·5회 주입의 Case 0/A/B/C 실행 및 그래프 육안 검토, CMD 보관. 이미지 원본 삽입 및 정량 검증은 미완료.
+- [S3 / S4a RTA 수행 방식 비교 (2026-12-01)](workbench/S3_RTA_Comparison/README.md): 3·4·5회 주입의 Case 0/A/B/C 실행 및 그래프 육안 검토, CMD 보관. Workbench 및 프로파일 이미지 6장 삽입 완료, 정량 검증은 미완료.

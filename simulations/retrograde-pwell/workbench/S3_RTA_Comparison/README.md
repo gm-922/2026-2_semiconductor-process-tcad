@@ -33,23 +33,36 @@
 ## 3. Workbench
 `grid_nm=5`, `N_implant=3,4,5`, `RTA_case=0,1,2,3`: 유효 비교 조건 12개. 제공 화면에는 실수로 추가된 Case 4까지 총 15개 조건이 보인다. CMD상 Case 4는 열처리 분기가 없으므로 분석 제외. 삭제 완료 여부는 확인되지 않았다.
 
-<!-- IMAGE: workbench.png (원본 이미지 업로드 후 아래 경로에 삽입) -->
+<p align="center"><img src="workbench.png" width="475" alt="S3 Workbench parameter settings"></p>
+
+*그림 1. 실제 Workbench 파라미터 설정 화면.*
 
 ## 4. 결과 프로파일 (BTotal)
 로그 축: 깊이 0~2.5 µm, 농도 1E14~1E18 cm⁻³. 빨강=Case 0, 초록=A, 파랑=B, 청록=C (N=3/4의 표시 범례 기준). 확대 및 N=5 화면은 범례가 없어 동일 색상 설정 여부를 독립 확인할 수 없다.
 
 ### N=3 — 전체 분포
-<!-- IMAGE: profiles/n-3.png -->
+![N=3 — RTA Case 0/A/B/C 전체 농도 분포](n-3.png)
+
+*그림 2. 3회 주입 후 RTA 방식별 BTotal 프로파일 (로그 축).*
+
 Case 0~3이 거의 겹치며 목표 영역 내 굴곡이 비교적 크다.
 
 ### N=4 — 전체 분포 및 Box 확대
-<!-- IMAGE: profiles/n-4.png -->
-<!-- IMAGE: profiles/n-4_scale_up.png -->
+| 전체 프로파일 (로그 축) | Box 구간 확대 (선형 축) |
+|:---:|:---:|
+| <img src="n-4.png" width="490" alt="N=4 full profile"> | <img src="n-4_scale_up.png" width="490" alt="N=4 zoomed profile"> |
+
+*그림 3–4. 4회 주입 후 RTA 방식별 농도 분포와 목표 구간 확대.*
+
 로그 축에서 차이가 작고, 확대 시 열처리 후 일부 피크 감소와 골 농도 상승이 관찰된다.
 
 ### N=5 — 전체 분포 및 Box 확대
-<!-- IMAGE: profiles/n-5.png -->
-<!-- IMAGE: profiles/n-5_scale_up.png -->
+| 전체 프로파일 (로그 축) | Box 구간 확대 (선형 축) |
+|:---:|:---:|
+| <img src="n-5.png" width="490" alt="N=5 full profile"> | <img src="n-5_scale_up.png" width="490" alt="N=5 zoomed profile"> |
+
+*그림 5–6. 5회 주입 후 RTA 방식별 농도 분포와 목표 구간 확대.*
+
 목표 구간에서 상대적으로 평탄한 분포를 보이며, 확대 시 작은 곡선 차이가 확인된다.
 
 ## 5. 기존 결과와 비교
@@ -64,7 +77,7 @@ Case 0~3이 거의 겹치며 목표 영역 내 굴곡이 비교적 크다.
 이번 그래프는 기존 결과와 시각적으로 유사하다. 짧은 RTA에 따른 확산이 주입 분포 폭에 비해 작다는 기존 해석과 부합하는 경향이나, 실제 NU 및 차이는 PLX/CSV 확보 후 계산해야 한다. A/B는 누적 시간도 다르며, A/C는 동일 온도·누적 시간 비교이지 모든 도펀트의 개별 열이력이 동일한 것은 아니다.
 
 ## 6. 평가 및 한계
-NU=(최대−최소)/(2×평균), 목표 구간 0.5~1.5 µm, 초기 기판 B 5E15 cm⁻³ 차감 기준. 기존 합격선 NU≤0.20, 표면비≤0.10, 유의차 기준 최대 농도차/1E17≥5% 또는 NU차≥0.02. 그래프는 기판을 포함한 BTotal. 원시 PLX/CSV 및 로그 미제공으로 정량 검증 및 실제 모델 확인 미완료. 이미지 원본의 전송이 완료되면 본문에 삽입한다.
+NU=(최대−최소)/(2×평균), 목표 구간 0.5~1.5 µm, 초기 기판 B 5E15 cm⁻³ 차감 기준. 기존 합격선 NU≤0.20, 표면비≤0.10, 유의차 기준 최대 농도차/1E17≥5% 또는 NU차≥0.02. 그래프는 기판을 포함한 BTotal. 원시 PLX/CSV 및 로그 미제공으로 정량 검증 및 실제 모델 확인 미완료. Workbench 및 프로파일 이미지 6장은 사용자 제공 원본 그대로 본문에 연결하였다.
 
 ## 7. 관련 파일
 - [실제 Workbench CMD](sprocess_fps.cmd)

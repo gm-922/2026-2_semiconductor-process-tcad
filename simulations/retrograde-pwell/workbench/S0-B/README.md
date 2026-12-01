@@ -21,6 +21,16 @@ Hsu et al. (2002), Sample 2의 다중 에너지 B 주입 및 열처리 레시피
 ## Workbench 및 결과
 사용자가 실행 완료를 확인했다. 화면상 grid_nm=5, 결과 노드 n10. BTotal 그래프(n10_S0B_BTotal.plx)는 깊이 방향 로그 농도 축으로 표시되었다.
 
+### Workbench 설정 화면
+
+![S0-B Workbench — grid_nm=5, n10](workbench.png)
+
+### BTotal 도핑 프로파일
+
+![S0-B BTotal depth profile](profile.png)
+
+*그림: 5회 B 주입 및 950°C 30분 열처리 후 전체 Boron 농도 (로그 축).*
+
 |항목|기존 팀원 TCAD|이번 그래프 육안 판독|문헌 근사값(팀원 보고)|
 |---|---:|---:|---:|
 |800 keV 관련 피크|1.54 µm|약 1.54 µm|약 1.6 µm|
